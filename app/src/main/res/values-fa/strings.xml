@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Persian localization. English remains the default fallback. -->
+    <string name="app_name" translatable="false">OBDroid</string>
+    <string name="app_description">اپ تشخیص عیب خودرو OBD برای آداپتور بلوتوث ELM327</string>
+    <string name="yes">بله</string>
+    <string name="no">خیر</string>
+    <string name="title_connecting">در حال اتصال…</string>
+    <string name="title_connected_to">متصل به %s</string>
+    <string name="status_connect_device">اتصال دستگاه</string>
+    <string name="status_online">انتخاب دستگاه</string>
+    <string name="status_demo_mode">حالت نمایشی</string>
+    <string name="status_viewing_saved">مشاهده داده‌های ذخیره‌شده</string>
+    <string name="back_again_to_exit">برای بستن این برنامه دوباره دکمه بازگشت را فشار دهید</string>
+    <string name="safety_recalls">فراخوان‌های ایمنی</string>
+    <string name="vin_hint">VIN 17 کاراکتری را وارد کنید</string>
+    <string name="search_recalls">جستجوی فراخوان‌ها</string>
+    <string name="recalls_open_in_browser">برای مشاهده جزئیات در NHTSA.gov ضربه بزنید</string>
+    <string name="recalls_summary_heading">خلاصه</string>
+    <string name="recalls_remedy_heading">اقدام اصلاحی</string>
+    <string name="recalls_tab_all">تمام فراخوان‌ها</string>
+    <string name="recalls_tab_all_with_count">تمام فراخوان‌ها (%1$d)</string>
+    <string name="recalls_tab_open">فراخوان‌های باز</string>
+    <string name="recalls_tab_open_with_count">فراخوان‌های باز (%1$d)</string>
+    <string name="recalls_open_loading_message">در حال دریافت فراخوان‌های باز از AutoCheck…</string>
+    <string name="recalls_open_empty_title">هیچ فراخوان باز یافت نشد</string>
+    <string name="recalls_open_empty_message">AutoCheck گزارش می‌دهد که هیچ فراخوان ایمنی باز برای این خودرو وجود ندارد.</string>
+    <string name="recalls_open_error_generic">امکان بارگذاری فراخوان‌های باز از AutoCheck وجود ندارد.</string>
+    <string name="recalls_open_error_mismatch">AutoCheck گزارش فراخوان‌های باز را داده اما جزئیاتی ارائه نکرده است.</string>
+    <string name="recalls_open_error_no_vin">برای جستجوی فراخوان‌های باز، VIN خودرو لازم است.</string>
+    <string name="recalls_open_default_description">کمپین فراخوان باز</string>
+    <string name="recalls_open_link_error">قادر به باز کردن جزئیات فراخوان AutoCheck نیست.</string>
+    <string name="recalls_open_retry">تلاش مجدد</string>
+    <string name="open_recalls_provider_badge">ارائه‌شده توسط AutoCheck</string>
+    <string name="open_recall_status_label">وضعیت: %1$s</string>
+    <string name="open_recall_date_label">تاریخ: %1$s</string>
+    <string name="open_recall_type_label">نوع: %1$s</string>
+    <string name="open_recall_nhtsa_label">شماره کمپین NHTSA: %1$s</string>
+    <string name="open_recall_oem_label">شماره سازنده: %1$s</string>
+    <string name="open_recall_view_on_nhtsa">مشاهده در NHTSA.gov</string>
+    <string name="menu_more">بیشتر</string>
+    <string name="menu_more_description">گزینه‌های بیشتر</string>
+    <string name="value_placeholder">--</string>
+    <string name="action_connect">اتصال</string>
+    <string name="obd_none">بدون سرویس</string>
+    <string name="obd_data">داده‌های زنده</string>
+    <string name="service_testcontrol">مجموعه تست</string>
+    <string name="obd_codes">کدهای خطا</string>
+    <string name="obd_clearcodes">پاک‌سازی کدها</string>
+    <string name="obd_clear_info">
+    این عمل MIL را بازنشانی کرده و همه اطلاعات تشخیصی مرتبط با انتشار را پاک می‌کند\n
+    از جمله:\n
+    - کدهای خطای تشخیصی\n
+    - Freeze frame data\n
+    - داده‌های آزمون سنسور اکسیژن\n
+    - وضعیت تست‌های پایش سیستم\n
+    - نتایج تست‌های پایش درون‌برد\n
+    - مسافتی که در حالی‌که MIL فعال بوده پیموده شده\n
+    - تعداد گرم‌شدن‌ها از زمان پاک‌شدن DTCs\n
+    - مسافت طی‌شده از زمان پاک‌شدن DTCs\n
+    - زمان روشن بودن موتور در حالی‌که MIL فعال بوده\n
+    - زمان گذشته از پاک‌شدن DTCs\n\n
+    ممکن است سایر اقدامات خاص سازنده نیز هنگام پاک‌سازی/بازنشانی رخ دهد.\n
+    از دست رفتن داده‌ها ممکن است باعث عملکرد ضعیف موقت خودرو شود در حالی‌که ECU خود را بازتنظیم می‌کند.
+    </string>
+    <string name="fault_codes_title">کدهای خطا</string>
+    <string name="fault_codes_empty_title">آماده برای اسکن</string>
+    <string name="fault_codes_empty_message">برای بررسی کدهای عیب‌یابی روی دکمه اسکن ضربه بزنید.</string>
+    <string name="fault_codes_button_scan">اسکن کدها</string>
+    <string name="fault_codes_button_rescan">دوباره اسکن</string>
+    <string name="fault_codes_generic_error">خطای غیرمنتظره</string>
+    <string name="fault_codes_scan_failed">اسکن ناموفق بود: %1$s</string>
+    <string name="fault_codes_clear_success">کدهای خطا با موفقیت پاک شدند</string>
+    <string name="fault_codes_clear_failed">پاک‌سازی کدها ناموفق بود: %1$s</string>
+    <string name="fault_codes_status_summary">%1$d تأیید شده / %2$d معلق</string>
+    <string name="fault_codes_no_codes">هیچ کد خطایی وجود ندارد</string>
+    <string name="fault_codes_engine_ok">عملکرد موتور طبیعی است</string>
+    <string name="fault_codes_clear_button">پاک‌سازی کدهای خطا</string>
+    <string name="fault_codes_status_confirmed">STORED</string>
+    <string name="fault_codes_status_pending">PENDING</string>
+    <string name="fault_codes_status_permanent">PERMANENT</string>
+    <string name="fault_codes_info_title">درباره کدهای خطا</string>
+    <string name="fault_codes_info_ack">متوجه شدم</string>
+    <string name="fault_codes_info_message">کدهای عیب‌یابی (DTCs)\n\nکدهای دائمی (قرمز)\nکدهای مرتبط با آلایندگی که با ابزار اسکن پاک نمی‌شوند. این کدها وقتی خودرو مشکل را برطرف‌شده تشخیص دهد به‌طور خودکار پاک می‌شوند.\n\nکدهای ذخیره‌شده (نارنجی)\nخطاهای فعال که چراغ چک انجن را روشن کرده‌اند. این‌ها نشان‌دهنده مشکلات جاری هستند که نیاز به بررسی دارند.\n\nکدهای موقت (زرد)\nمشکلات ناپیوسته که شناسایی شده‌اند اما هنوز تأیید نشده‌اند. واحد کنترل الکترونیک (ECU) این شرایط را زیر نظر دارد.\n\nپیش‌شماره‌های کد:\nP - نیروی محرکه (موتور، گیربکس)\nC - شاسی (ABS، تعلیق)\nB - بدنه (کیسه هوا، تهویه)\nU - شبکه یا ارتباطات\n\nنحوه کار:\nاین صفحه خودرو را با استفاده از OBD-II Mode 03 (stored codes)، Mode 07 (pending codes) و Mode 0A (permanent codes) اسکن می‌کند. برای مشاهده جزئیات، پاک‌سازی یا جستجوی رفع، روی هر کد ضربه بزنید.</string>
+    <string name="main_info_title">درباره OBD-Droid</string>
+    <string name="main_info_ack">متوجه شدم</string>
+    <string name="main_info_message">OBD-Droid به پورت OBD-II خودرو متصل می‌شود تا عملکرد موتور را مانیتور، مشکلات را تشخیص و وضعیت سلامت خودرو را پیگیری کند.\n\nشروع به کار:\n1. برای انتخاب آداپتور OBD-II روی «اتصال» ضربه بزنید\n2. اتصال از طریق Bluetooth، USB یا WiFi را انتخاب کنید\n3. پس از اتصال، ویژگی‌ها را از صفحه اصلی بررسی کنید\n\nویژگی‌ها:\n• داده زنده - پارامترهای موتور به‌صورت لحظه‌ای\n• کدهای خطا - تشخیص چراغ چک انجن\n• اطلاعات خودرو - VIN، پروتکل‌ها، جزئیات ECU\n• نمودارها - نمایش داده‌های حسگر در طول زمان\n\nنکات:\n• برای بهترین نتیجه، آداپتور را هنگام رانندگی متصل نگه دارید\n• برخی ویژگی‌ها نیاز به باز بودن احتراق (IGNITION ON) دارند\n• همه خودروها از همه حالت‌های OBD-II پشتیبانی نمی‌کنند</string>
+    <string name="live_data_info_title">درباره داده‌های زنده</string>
+    <string name="live_data_info_ack">متوجه شدم</string>
+    <string name="live_data_info_message">پارامترها و داده‌های حسگر موتور را به‌صورت بلادرنگ مانیتور کنید.\n\nنحوه کار:\nداده‌ها به‌طور مداوم از PIDs (شناسه‌های پارامتر) پشتیبانی‌شده به‌روزرسانی می‌شوند. برای مشاهده در حالت نمودار یا فعال‌کردن GPS/تله‌متری حرکت برای ردیابی پیشرفته، روی هر پارامتر ضربه بزنید.\n\nویژگی‌ها:\n• به‌روزرسانی‌های لحظه‌ای حسگر\n• یکپارچه‌سازی GPS برای سرعت/موقعیت\n• حسگرهای حرکتی (شتاب، ژیروسکوپ)\n• ذخیره گزارش‌ها برای تحلیل\n• ایجاد PIDs سفارشی برای مانیتورینگ پیشرفته\n\nنکات:\n• همه خودروها تمام PIDs را پشتیبانی نمی‌کنند\n• نرخ تازه‌سازی به سرعت آداپتور بستگی دارد\n• PIDs سفارشی اجازه مانیتور کردن پارامترهای غیراستاندارد را می‌دهد</string>
+    <string name="chart_info_title">درباره نمودارها</string>
+    <string name="chart_info_ack">متوجه شدم</string>
+    <string name="chart_info_message">داده‌های حسگر را در طول زمان بصری‌سازی کنید تا الگوها و روندها را شناسایی کنید.\n\nویژگی‌ها:\n• رسم هم‌زمان چند پارامتر\n• زوم و پیمایش در داده‌های تاریخی\n• گرفتن عکس فوری از نمودارها برای بررسی بعدی\n• اشتراک‌گذاری نمودارها با مکانیک‌ها یا دوستان\n\nنکات:\n• برای ثابت کردن نمای فعلی، نمودار را با لمس طولانی نگه‌دارید\n• از عکس فوری برای ذخیره روندهای مهم استفاده کنید\n• نمودارها به تشخیص مشکلات پراکنده کمک می‌کنند</string>
+    <string name="vehicle_info_info_title">درباره اطلاعات خودرو</string>
+    <string name="vehicle_info_info_ack">متوجه شدم</string>
+    <string name="vehicle_info_info_message">مشاهده اطلاعات دقیق درباره خودروی شما و سیستم‌های داخلی آن.\n\nاطلاعات نمایش‌داده‌شده:\n• VIN (شماره شناسایی خودرو)\n• پروتکل‌های OBD پشتیبانی‌شده\n• جزئیات ECU (واحد کنترل موتور)\n• شناسه‌های کالیبراسیون\n• وضعیت سازگاری با استانداردهای آلایندگی\n\nویژگی‌ها:\n• تازه‌سازی برای به‌روزرسانی اطلاعات\n• ذخیره گزارش‌ها برای سوابق\n• تأیید مشخصات خودرو\n\nموارد استفاده:\n• تأیید VIN قبل از خرید\n• بررسی آمادگی انتشار آلایندگی\n• بررسی نسخه‌های فریم‌ویر ECU</string>
+    <string name="custom_pid_info_title">درباره PIDهای سفارشی</string>
+    <string name="custom_pid_info_ack">متوجه شدم</string>
+    <string name="custom_pid_info_message">ایجاد و مدیریت PIDهای سفارشی برای پایش پیشرفته خودروی شما.\n\nPIDهای سفارشی چیستند؟\nPIDهای سفارشی به شما اجازه می‌دهند پارامترهای غیراستاندارد OBD مربوط به برند/مدل خودروی خود را مانیتور کنید، مانند بوست توربو، دمای گیربکس یا سنسورهای اختصاصی سازنده.\n\nویژگی‌ها:\n• وارد کردن/خروجی گرفتن تعاریف PID\n• ایجاد فرمول‌ها و واحدهای سفارشی\n• اشتراک‌گذاری PIDها با سایر کاربران\n• آزمایش PIDها قبل از ذخیره\n\nنکات:\n• برای مقادیر PID به دفترچه خدمات خودرو مراجعه کنید\n• PIDهای جدید را با دقت آزمایش کنید تا از خطا جلوگیری شود\n• PIDهای کارا را با جامعه به اشتراک بگذارید</string>
+    <string name="scan_info_title">درباره اسکن تشخیصی</string>
+    <string name="scan_info_ack">متوجه شدم</string>
+    <string name="scan_info_message">انجام عیب‌یابی جامع و بررسی وضعیت سلامت خودرو.\n\nانواع اسکن:\n• اسکن سریع - بررسی سریع کدهای خطا\n• اسکن کامل - تحلیل جامع سیستم‌ها\n• اسکن آلایندگی - مانیتورهای آمادگی\n\nویژگی‌ها:\n• تحلیل مبتنی بر هوش مصنوعی\n• اشتراک‌گذاری گزارش‌ها با مکانیک‌ها\n• درخواست کمک تشخیصی از CoPilot\n• پیگیری تاریخچه اسکن‌ها\n\nنکات:\n• برای دقت بیشتر اسکن‌ها را با گرم بودن موتور انجام دهید\n• اسکن‌های منظم به شناسایی زودهنگام مشکلات کمک می‌کنند\n• از تحلیل هوش مصنوعی برای پیشنهادهای تعمیر استفاده کنید</string>
+    <plurals name="fault_codes_count">
+        <item quantity="one">%d کد خطا یافت شد</item>
+        <item quantity="other">%d کد خطا یافت شد</item>
+    </plurals>
+    <string name="fault_codes_details_title">جزئیات کد خطا</string>
+    <string name="fault_codes_type_pending">کد در انتظار</string>
+    <string name="fault_codes_type_confirmed">کد تأییدشده</string>
+    <string name="fault_codes_freeze_connect_first">ابتدا به خودرو متصل شوید</string>
+    <string name="fault_codes_freeze_not_available">هیچ فریز فریمی موجود نیست</string>
+    <string name="fault_codes_nonda_watch_guide">راهنمای گام‌به‌گام nonda را ببینید</string>
+    <string name="fault_codes_nonda_search_channel">کانال nonda را برای این کد جستجو کنید</string>
+    <string name="fault_codes_web_search_failed">امکان جستجو در وب نیست</string>
+    <string name="fault_codes_nonda_not_found">نمی‌توان YouTube را برای این کد باز کرد</string>
+    <string name="fault_codes_nonda_searching">در حال باز کردن نتایج جستجوی nonda برای %1$s</string>
+    <string name="fault_codes_nonda_failed">نمی‌توان YouTube را باز کرد. لطفاً بعداً مجدداً تلاش کنید.</string>
+    <string name="fault_codes_copied">کپی شد: %1$s</string>
+    <string name="fault_codes_copy_failed">امکان کپی در کلیپ‌بورد وجود ندارد</string>
+    <string name="emissions_empty_title">آماده برای اسکن</string>
+    <string name="emissions_empty_message">وضعیت آماده‌بودن سیستم انتشار آلاینده‌ها را بررسی کرده و تشخیص‌های سیستم را پایش کنید</string>
+    <string name="emissions_button_scan">اسکن وضعیت انتشار آلاینده‌ها</string>
+    <string name="obd_test_progress">کنترل تست OBD در حال اجراست.\n\n    لطفاً واکنش خودرو را بررسی کنید.</string>
+    <string name="obd_test_confirm">اجرای کنترل تست OBD درخواست شد.\n\n\n    اجرای کنترل تست OBD ممکن است باعث موارد زیر شود:\n\n    - حرکت خودرو\n\n    - دود اگزوز\n\n    - دمای بالای اگزوز\n\n    - صدای بلند موتور\n\n    - بخارات سوخت\n\n    - و غیره.\n\n\n    لطفاً تایید کنید که این کنترل تست را تنها با پذیرش خطر خود و فقط در محیط آزمایشی ایمن انجام می‌دهید!\n    </string>
+    <string name="select_device">انتخاب آداپتور</string>
+    <string name="title_paired_devices">دستگاه‌های جفت‌شده</string>
+    <string name="send_to">ارسال به</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="time">زمان [s]</string>
+    <string name="chart">نمودار</string>
+    <string name="demo_stopped">اتصال دستگاه قطع شد</string>
+    <string name="snapshot">اسنپ‌شات</string>
+    <string name="save">ذخیره داده‌ها</string>
+    <string name="load">بارگذاری داده‌ها</string>
+    <string name="saved_data">داده‌های ذخیره‌شده</string>
+    <string name="loaded">بارگذاری شد</string>
+    <string name="saved">ذخیره شد</string>
+    <string name="connected_to">&quot;متصل به &quot;</string>
+    <string name="demo">آداپتور دمو متصل</string>
+    <string name="saving_data">در حال ذخیره‌سازی داده‌ها …</string>
+    <string name="loading_data">در حال بارگذاری داده‌ها …</string>
+    <string name="connection_required_title">هیچ خودرویی متصل نیست</string>
+    <string name="connection_required_message">برای ادامه لطفاً آداپتور را متصل کنید.</string>
+    <string name="connection_overlay_connecting_title">در حال اتصال به آداپتور…</string>
+    <string name="connection_overlay_connecting_subtitle">در حال برقراری ارتباط، لطفاً صبر کنید</string>
+    <string name="connection_overlay_decoding_title">در حال بارگذاری داده‌های خودرو…</string>
+    <string name="connection_overlay_decoding_subtitle">در حال پردازش اطلاعات خودرو</string>
+    <string name="connection_overlay_finalizing_title">در حال بارگذاری داده‌های خودرو…</string>
+    <string name="connection_overlay_finalizing_subtitle">در حال تکمیل مشخصات خودرو</string>
+    <string name="connection_overlay_failed_title">اطلاعات خودرو در دسترس نیست</string>
+    <string name="connection_overlay_failed_subtitle">برای تلاش مجدد، آداپتور را دوباره متصل کنید.</string>
+    <string name="action_save_report">ذخیره گزارش</string>
+    <string name="fault_codes_report_title">ذخیره گزارش کدهای خطا</string>
+    <string name="fuel_economy_report_title">ذخیره گزارش مصرف سوخت</string>
+    <string name="dashboard">داشبورد</string>
+    <string name="hud">نمایشگر سربالا (HUD)</string>
+    <string name="filter">فیلتر انتخاب شد</string>
+    <string name="settings">تنظیمات</string>
+    <string name="measure_system_description">واحدهای سرعت، دما، فشار، مسافت و جریان هوا را تنظیم می‌کند</string>
+    <string name="measure_system">واحدهای اندازه‌گیری</string>
+    <string name="metric">متریک (km/h، °C، kPa، km)</string>
+    <string name="imperial">امپریال (mph، °F، PSI، miles)</string>
+    <string-array name="measure_options" translatable="false">
+        <item>@string/metric</item>
+        <item>@string/imperial</item>
+    </string-array>
+    <string-array name="measure_option_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+    <string name="items_for_display">داده‌های قابل نمایش</string>
+    <string name="items_for_display_descr">انتخاب کنید کدام داده‌های خودرو نمایش داده شوند</string>
+    <string-array name="empty" translatable="false">
+    </string-array>
+    <string name="logging_level">سطح لاگ‌گیری</string>
+    <string name="logging_level_description">میزان جزئیاتی که در لاگ‌های اشکال‌زدایی ثبت می‌شود</string>
+    <string-array name="logging_options" translatable="false">
+        <item>OFF</item>
+        <item>SEVERE</item>
+        <item>WARNING</item>
+        <item>INFO</item>
+        <item>CONFIG</item>
+        <item>FINE</item>
+        <item>FINER</item>
+        <item>FINEST</item>
+        <item>ALL</item>
+    </string-array>
+    <string name="select_fault_code">کد خطا را انتخاب کنید …</string>
+    <string name="devices_found">%d دستگاه USB پیدا شد</string>
+    <string name="unabletoconnect">امکان اتصال به دستگاه وجود ندارد</string>
+    <string name="connectionlost">ارتباط با دستگاه قطع شد</string>
+    <string name="disable_elm_cmds">دستورات آداپتور غیرفعال</string>
+    <string name="disable_elm_cmds_descr">پیشرفته: در صورت بروز مشکل، دستورات مشخص آداپتور را غیرفعال کنید</string>
+    <string name="elm_adaptive_timing">زمان‌بندی تطبیقی</string>
+    <string name="elm_adaptive_timing_descr">اجازه دهید آداپتور به‌طور خودکار زمان‌بندی ارتباط را تنظیم کند</string>
+    <string name="elm_reset_on_nrc">بازنشانی آداپتور در صورت خطا</string>
+    <string name="elm_reset_on_nrc_descr">آداپتور را هنگام بروز خطاهای ارتباطی به‌طور خودکار بازنشانی می‌کند</string>
+    <string name="disconnect">قطع اتصال</string>
+    <string name="disconnect_confirm_title">تأیید قطع اتصال</string>
+    <string name="disconnect_confirm_message">آیا مطمئن هستید که می‌خواهید اتصال به آداپتور را قطع کنید؟</string>
+    <string name="elm_options">گزینه‌های آداپتور</string>
+    <string name="elm_custom_init">راه‌اندازی اولیه سفارشی</string>
+    <string name="elm_custom_init_descr">پیشرفته: دستورات سفارشی که هنگام راه‌اندازی به آداپتور ارسال می‌شوند</string>
+    <string name="UNDEFINED">تعریف‌نشده</string>
+    <string name="INITIALIZING">در حال راه‌اندازی…</string>
+    <string name="INITIALIZED">راه‌اندازی شد</string>
+    <string name="ECU_DETECT">شناسایی ECU…</string>
+    <string name="ECU_DETECTED">ECU شناسایی شد</string>
+    <string name="ECU_SELECTED">خودرو متصل شد</string>
+    <string name="CONNECTING">در حال اتصال…</string>
+    <string name="CONNECTED">متصل</string>
+    <string name="NODATA">بدون داده</string>
+    <string name="STOPPED">متوقف</string>
+    <string name="DISCONNECTED">قطع‌شده</string>
+    <string name="BUSERROR">خطای BUS</string>
+    <string name="DATAERROR">خطای DATA</string>
+    <string name="RXERROR">خطای RX</string>
+    <string name="ERROR">خطا</string>
+    <string name="data_disable_max">حد تحمل خطا</string>
+    <string name="data_disable_max_description">تعداد خطاها قبل از غیرفعال‌سازی موقت سنسور</string>
+    <string-array name="elmcomm_states" translatable="false">
+        <item>@string/UNDEFINED</item>
+        <item>@string/INITIALIZING</item>
+        <item>@string/INITIALIZED</item>
+        <item>@string/ECU_DETECT</item>
+        <item>@string/ECU_DETECTED</item>
+        <item>@string/ECU_SELECTED</item>
+        <item>@string/CONNECTING</item>
+        <item>@string/CONNECTED</item>
+        <item>@string/NODATA</item>
+        <item>@string/STOPPED</item>
+        <item>@string/DISCONNECTED</item>
+        <item>@string/BUSERROR</item>
+        <item>@string/DATAERROR</item>
+        <item>@string/RXERROR</item>
+        <item>@string/ERROR</item>
+    </string-array>
+    <string name="csv_export_options">گزینه‌های خروجی CSV</string>
+    <string name="csv_field_delimiter">جداکننده فیلد</string>
+    <string name="csv_field_delimiter_description">کاراکتری که برای جدا کردن فیلدهای داده استفاده می‌شود</string>
+    <string name="csv_rec_delimiter">جداکننده رکورد</string>
+    <string name="csv_rec_delimiter_description">کاراکتری که برای جدا کردن سطرهای داده استفاده می‌شود</string>
+    <string name="csv_text_quoted">قرار دادن علامت نقل‌قول دور فیلدهای متنی</string>
+    <string name="csv_text_quoted_description">فیلدهای متنی را در علامت نقل‌قول قرار می‌دهد</string>
+    <string name="tab">TAB</string>
+    <string name="comma">COMMA</string>
+    <string name="semicolon">SEMICOLON</string>
+    <string name="send_after_export">اشتراک‌گذاری پس از خروجی‌گیری</string>
+    <string name="send_after_export_descr">بلافاصله پس از خروجی‌گیری، برای اشتراک‌گذاری فایل از شما پرسش می‌شود</string>
+    <string-array name="csv_field_delim_options" translatable="false">
+        <item>@string/tab</item>
+        <item>@string/comma</item>
+        <item>@string/semicolon</item>
+    </string-array>
+    <string-array name="csv_field_delim_values" translatable="false">
+        <item>\t</item>
+        <item>,</item>
+        <item>;</item>
+    </string-array>
+    <string-array name="csv_record_delim_options" translatable="false">
+        <item>CR</item>
+        <item>LF</item>
+        <item>CRLF</item>
+    </string-array>
+    <string-array name="csv_record_delim_values" translatable="false">
+        <item>\r</item>
+        <item>\n</item>
+        <item>\r\n</item>
+    </string-array>
+    <string-array name="remote_telemetry_protocol_options">
+        <item>TCP (tcp://)</item>
+        <item>SSL/TLS (ssl://)</item>
+    </string-array>
+    <string-array name="remote_telemetry_protocol_values" translatable="false">
+        <item>tcp</item>
+        <item>ssl</item>
+    </string-array>
+    <string-array name="remote_telemetry_qos_options">
+        <item>At most once (QoS 0)</item>
+        <item>At least once (QoS 1)</item>
+        <item>Exactly once (QoS 2)</item>
+    </string-array>
+    <string-array name="remote_telemetry_qos_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="remote_telemetry_update_period_options">
+        <item>5 seconds</item>
+        <item>10 seconds</item>
+        <item>30 seconds</item>
+        <item>60 seconds</item>
+    </string-array>
+    <string-array name="remote_telemetry_update_period_values" translatable="false">
+        <item>5</item>
+        <item>10</item>
+        <item>30</item>
+        <item>60</item>
+    </string-array>
+    <string name="full_screen_display">حالت تمام‌صفحه</string>
+    <string name="full_screen_display_description">نوارهای سیستم را مخفی می‌کند تا تجربه‌ای تمام‌صفحه و تاریک‌تر فراهم شود</string>
+    <string name="display_color">رنگ نمایش</string>
+    <string name="customize_display">سفارشی‌سازی نمایش داده‌ها</string>
+    <string name="display_range">محدوده نمایش</string>
+    <string name="reset_default">پیش‌فرض</string>
+    <string name="update_period_s">دوره به‌روزرسانی [s]</string>
+    <string name="ecu_list_title">ماژول‌های ECU</string>
+    <string name="csv_logging_title">ثبت داده‌های CSV</string>
+    <string name="csv_logging_channel_description">ذخیره اندازه‌گیری‌های زنده OBD در فایل‌های CSV</string>
+    <string name="csv_logging_start">شروع ثبت CSV</string>
+    <string name="csv_logging_stop">توقف ثبت CSV</string>
+    <string name="csv_logging_notification_title">ثبت CSV فعال است</string>
+    <string name="csv_logging_notification_text">در مجموع %1$d نقطه در %2$d سطر ثبت شد</string>
+    <string name="csv_logging_finished_text">لاگ با نام %1$s ذخیره شد</string>
+    <string name="csv_logging_auto_paused">ثبت پس از عدم فعالیت متوقف شد. آخرین فایل: %1$s</string>
+    <string name="csv_logging_share">اشتراک‌گذاری لاگ</string>
+    <string name="csv_logging_started">ثبت CSV آغاز شد</string>
+    <string name="csv_logging_stopped">ثبت CSV متوقف شد</string>
+    <string name="csv_logging_auto_pause_message">ثبت CSV پس از 60 ثانیه عدم فعالیت متوقف شد</string>
+    <string name="csv_logging_error">شروع ثبت CSV ممکن نیست؛ فضای ذخیره‌سازی در دسترس نیست</string>
+    <string name="gps_field_latitude">عرض جغرافیایی GPS</string>
+    <string name="gps_field_longitude">طول جغرافیایی GPS</string>
+    <string name="gps_field_altitude">ارتفاع GPS</string>
+    <string name="gps_field_bearing">جهت حرکت GPS</string>
+    <string name="gps_field_speed">سرعت GPS</string>
+    <string name="gps_telemetry_start">فعال‌سازی تله‌متری GPS</string>
+    <string name="gps_telemetry_stop">غیرفعال‌سازی تله‌متری GPS</string>
+    <string name="gps_telemetry_started">تله‌متری GPS فعال شد</string>
+    <string name="gps_telemetry_stopped">تله‌متری GPS غیرفعال شد</string>
+    <string name="gps_permission_rationale">برای ثبت تله‌متری GPS همراه با داده‌های خودرو، دسترسی به موقعیت لازم است.</string>
+    <string name="gps_permission_denied">دسترسی به موقعیت رد شد. تله‌متری GPS همچنان غیرفعال است.</string>
+    <string name="sensor_field_acc_x">شتاب X</string>
+    <string name="sensor_field_acc_y">شتاب Y</string>
+    <string name="sensor_field_acc_z">شتاب Z</string>
+    <string name="motion_telemetry_start">فعال‌سازی تله‌متری حرکت</string>
+    <string name="motion_telemetry_stop">غیرفعال‌سازی تله‌متری حرکت</string>
+    <string name="motion_telemetry_started">تله‌متری حرکت فعال شد</string>
+    <string name="motion_telemetry_stopped">تله‌متری حرکت غیرفعال شد</string>
+    <string name="remote_telemetry_settings_title">تله‌متری از راه دور</string>
+    <string name="remote_telemetry_host_title">میزبان سرور</string>
+    <string name="remote_telemetry_host_summary">نام میزبان یا آدرس IP سرور تله‌متری از راه دور شما.</string>
+    <string name="remote_telemetry_port_title">پورت سرور</string>
+    <string name="remote_telemetry_port_summary">پورت TCP سرور (پیش‌فرض 1883).</string>
+    <string name="remote_telemetry_protocol_title">پروتکل</string>
+    <string name="remote_telemetry_prefix_title">پیشوند موضوع</string>
+    <string name="remote_telemetry_prefix_summary">پیشوندی که به ابتدای هر موضوع منتشرشده اضافه می‌شود (مثلاً obddroid/vehicle/).</string>
+    <string name="remote_telemetry_username_title">نام کاربری</string>
+    <string name="remote_telemetry_password_title">رمز عبور</string>
+    <string name="remote_telemetry_client_id_title">شناسه کلاینت</string>
+    <string name="remote_telemetry_qos_title">سطح QoS</string>
+    <string name="remote_telemetry_update_period_title">فاصله انتشار</string>
+    <string name="remote_telemetry_retain_title">نگهداری پیام‌ها</string>
+    <string name="remote_telemetry_selected_items_title">آیتم‌های داده برای اشتراک‌گذاری</string>
+    <string name="remote_telemetry_publish_all_items">تمام آیتم‌های داده موجود به اشتراک گذاشته می‌شوند.</string>
+    <string name="remote_telemetry_items_selected">%1$d مورد انتخاب شده.</string>
+    <string name="remote_telemetry_password_configured">رمز عبور تنظیم شده</string>
+    <string name="remote_telemetry_password_not_configured">تنظیم نشده - برای تنظیم ضربه بزنید</string>
+    <string name="remote_telemetry_password_cleared">رمز عبور تله‌متری از راه دور حذف شد</string>
+    <string name="remote_telemetry_password_saved">رمز عبور به‌طور ایمن ذخیره شد</string>
+    <string name="remote_telemetry_publisher_start">فعال کردن تله‌متری از راه دور</string>
+    <string name="remote_telemetry_publisher_stop">غیرفعال کردن تله‌متری از راه دور</string>
+    <string name="remote_telemetry_publisher_started">تله‌متری از راه دور فعال شد</string>
+    <string name="remote_telemetry_publisher_stopped">تله‌متری از راه دور غیرفعال شد</string>
+    <string name="remote_telemetry_status_title">وضعیت تله‌متری از راه دور</string>
+    <string name="remote_telemetry_status_never">هنوز هیچ تلاشی برای تله‌متری از راه دور انجام نشده است</string>
+    <string name="remote_telemetry_status_waiting_for_data">تله‌متری از راه دور راه‌اندازی شد، منتظر داده‌های جدید است</string>
+    <string name="remote_telemetry_status_publish_success">آخرین ارسال تله‌متری موفقیت‌آمیز بود</string>
+    <string name="remote_telemetry_status_failure">آخرین ارسال تله‌متری در %1$s شکست خورد: %2$s</string>
+    <string name="remote_telemetry_status_success">آخرین ارسال تله‌متری در %1$s موفقیت‌آمیز بود</string>
+    <string name="remote_telemetry_status_stopped">تله‌متری از راه دور متوقف شد</string>
+    <string name="remote_telemetry_status_stopped_at">تله‌متری از راه دور در %1$s متوقف شد</string>
+    <string name="remote_telemetry_status_waiting_since">تله‌متری از راه دور از %1$s در انتظار دریافت داده است</string>
+    <string name="remote_telemetry_status_error_configuration">تنظیمات سرور ناقص است</string>
+    <string name="remote_telemetry_status_error_client">امکان ایجاد کلاینت تله‌متری از راه دور وجود ندارد</string>
+    <string name="remote_telemetry_status_error_unknown">خطای ناشناختهٔ تله‌متری از راه دور</string>
+    <string name="remote_telemetry_status_snackbar_failure">تله‌متری از راه دور ناموفق بود: %1$s</string>
+    <string name="remote_telemetry_status_snackbar_recovered">تله‌متری از راه دور بازیابی شد</string>
+    <string name="remote_telemetry_not_configured_title">تله‌متری از راه دور پیکربندی نشده</string>
+    <string name="remote_telemetry_not_configured_message">تله‌متری از راه دور قبل از فعال‌سازی نیاز به پیکربندی دارد.\n\nلطفاً در تنظیمات موارد زیر را پیکربندی کنید:\n• میزبان سرور (الزامی)\n• پورت (پیش‌فرض: 1883)\n• پیش‌وند موضوع\n• نام‌کاربری/رمز عبور (در صورت نیاز)</string>
+    <string name="remote_telemetry_not_configured_open_settings">باز کردن تنظیمات</string>
+    <string name="copilot_settings_title">دستیار CoPilot</string>
+    <string name="copilot_enable_title">فعال‌سازی CoPilot</string>
+    <string name="copilot_enable_summary">همراه هوش مصنوعی به سبک Knight Rider که می‌تواند عیب‌یابی را توضیح دهد و در روندهای کاری کمک کند.</string>
+    <string name="copilot_wake_word_title">استفاده از واژهٔ فعال‌سازی</string>
+    <string name="copilot_wake_word_summary">قبل از فعال‌شدن حالت صوتی منتظر واژهٔ «OBD Droid» می‌ماند. در محیط‌های پرصدا یا حساس به حریم خصوصی، غیرفعال کنید.</string>
+    <string-array name="copilot_voice_options" translatable="false">
+        <item>Alloy (Neutral)</item>
+        <item>Echo (Male)</item>
+        <item>Fable (British Male)</item>
+        <item>Onyx (Deep Male)</item>
+        <item>Nova (Female)</item>
+        <item>Shimmer (Soft Female)</item>
+    </string-array>
+    <string-array name="copilot_voice_values" translatable="false">
+        <item>alloy</item>
+        <item>echo</item>
+        <item>fable</item>
+        <item>onyx</item>
+        <item>nova</item>
+        <item>shimmer</item>
+    </string-array>
+    <string-array name="openai_model_options" translatable="false">
+        <item>GPT-4o (Recommended - Most Accurate)</item>
+        <item>GPT-4o Mini (Faster, Lower Cost)</item>
+        <item>GPT-4 Turbo (Legacy)</item>
+    </string-array>
+    <string-array name="openai_model_values" translatable="false">
+        <item>gpt-4o</item>
+        <item>gpt-4o-mini</item>
+        <item>gpt-4-turbo</item>
+    </string-array>
+</resources>
