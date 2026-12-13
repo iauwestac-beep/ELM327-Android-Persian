@@ -22,6 +22,8 @@ jobs:
         with:
           packages: "platform-tools platforms;android-35 build-tools;35.0.0"
       - run: sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+      - name: Pin AAPT2 executable
+        run: echo "android.aapt2FromMavenOverride=$ANDROID_HOME/build-tools/35.0.0/aapt2" >> gradle.properties
       - run: ./gradlew --no-daemon assembleDebug
       - uses: actions/upload-artifact@v4
         with:
